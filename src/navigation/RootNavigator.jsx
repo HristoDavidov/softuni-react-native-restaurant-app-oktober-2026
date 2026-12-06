@@ -47,7 +47,7 @@ export default function RootNavigator() {
                     component={InfoScreen} 
                     options={
                         {
-                            headerShown: false,
+                        
                             tabBarIcon: ({ color, size }) => (
                                 <Ionicons name="information-circle" color={color} size={size} />
                             )
